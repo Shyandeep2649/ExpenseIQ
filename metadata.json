@@ -1,0 +1,6 @@
+{
+  "name": "Copy of ExpenseIQ",
+  "version": "1.0.0",
+  "description": "A next-generation, AI-powered expense tracker featuring a futuristic glassmorphism UI, automatic transaction parsing via Gemini, and predictive analytics.",
+  "requestFramePermissions": []
+}
